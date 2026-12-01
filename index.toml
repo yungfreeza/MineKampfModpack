@@ -695,7 +695,7 @@ hash = "2b1b09e7dd37a3c154e17fbc6d388c4fd9b944637e3f205b0b81eaaba8b745ef"
 
 [[files]]
 file = "shaderpacks/solas-shader-v3-7b-harvest.pw.toml"
-hash = "0e4426f3413212ed31fb0e14844c21ce137c93b95a931747009c7f81d9ed145d"
+hash = "64a6685f05c2174f8831bde8f1543a307128973bfb827087995d0e691e9b9060"
 metafile = true
 
 [[files]]

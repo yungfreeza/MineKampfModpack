@@ -3,6 +3,6 @@ filename = "Solas_Shader_V3.7b_Harvest.zip"
 side = "client"
 
 [download]
-url = "https://yungfreeza.github.io/MineKampfModpack/Solas_Shader_V3.7b_Harvest"
+url = "https://yungfreeza.github.io/MineKampfModpack/Solas_Shader_V3.7b_Harvest.zip"
 hash-format = "sha512"
 hash = "fe35aab8ad1fa4829e1ef7fe4f6f540ee39d52f3f8b6555679e2e0041dfd1f31a4a1bb53461bbe690a9199c1499a08b819227752f1d91e16e6e9c6f0e39428f1"
