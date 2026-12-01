@@ -1,13 +1,13 @@
 name = "Easy NPC: Config UI"
-filename = "easy_npc_config_ui-fabric-1.21.1-7.20.0.jar"
+filename = "easy_npc_config_ui-fabric-1.21.1-7.21.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/uTGjf7vA/versions/wa1trCAh/easy_npc_config_ui-fabric-1.21.1-7.20.0.jar"
+url = "https://cdn.modrinth.com/data/uTGjf7vA/versions/siporbwP/easy_npc_config_ui-fabric-1.21.1-7.21.0.jar"
 hash-format = "sha512"
-hash = "faa9d211fcda413d36a29354064bdb9ae42eb5507f07d28f7bf368421e8cc2e752d6dc0cb1ca2e28d6eadb0e85e4002f90065d3e0e331f4cc957829375e561ae"
+hash = "3a02406a4f58dd115251655b1dd4cf1eb8b9dd444660f689f8ff8f106c9c883cb0eec41cbc79044104b7b11c88f98567f12b0e41492702d71f137e49163bead3"
 
 [update]
 [update.modrinth]
 mod-id = "uTGjf7vA"
-version = "wa1trCAh"
+version = "siporbwP"

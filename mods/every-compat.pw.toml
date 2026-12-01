@@ -1,13 +1,13 @@
 name = "Every Compat (Wood Good)"
-filename = "everycomp-1.21-2.11.59-fabric.jar"
+filename = "everycomp-1.21-2.11.62-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eiktJyw1/versions/Un9LsWSl/everycomp-1.21-2.11.59-fabric.jar"
+url = "https://cdn.modrinth.com/data/eiktJyw1/versions/fJyyFiAr/everycomp-1.21-2.11.62-fabric.jar"
 hash-format = "sha512"
-hash = "88d37845fcee3c4685ce4feb9a29407300544673b10d657bff3db0ca9b1e7716cd3c5e4054ca2a9b66a34b0af6c0613791793580571ad9fe71b24d46261bd250"
+hash = "6d5c8588a87963e61b35b4a038f3f7883572ae403e3f3e10d1adf48720e7a5fa20bf5571ad93e61f7645627255797ecc6e77aeac0c5a0556d95ea9a5e93ce292"
 
 [update]
 [update.modrinth]
 mod-id = "eiktJyw1"
-version = "Un9LsWSl"
+version = "fJyyFiAr"

@@ -1,13 +1,13 @@
 name = "Easy NPC"
-filename = "easy_npc_bundle-fabric-1.21.1-7.20.0.jar"
+filename = "easy_npc_bundle-fabric-1.21.1-7.21.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/CgGEe1h3/versions/Jaf54zbb/easy_npc_bundle-fabric-1.21.1-7.20.0.jar"
+url = "https://cdn.modrinth.com/data/CgGEe1h3/versions/CihYlRqd/easy_npc_bundle-fabric-1.21.1-7.21.0.jar"
 hash-format = "sha512"
-hash = "f84d1ce736ebd2c1056f89ac28a811ef534e0a3ce853461d1b723e2390f50411e7f561e897b6b393c9c72c49a7e1734da13b1964907ceb472ee61c41d9b4e76a"
+hash = "b24ed0636e3d9cff895df4f9a878e986aadbba0a1bce0e09c62b8a3a3514f280659ed72a7fc2cb22fc5a28aa354edf274074048cfc4cac6eae9cf4ac84e4e199"
 
 [update]
 [update.modrinth]
 mod-id = "CgGEe1h3"
-version = "Jaf54zbb"
+version = "CihYlRqd"
