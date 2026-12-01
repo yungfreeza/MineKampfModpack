@@ -5,6 +5,11 @@ file = "Solas Shader V3.7b.zip.txt"
 hash = "2b1b09e7dd37a3c154e17fbc6d388c4fd9b944637e3f205b0b81eaaba8b745ef"
 
 [[files]]
+file = "config/iris.properties"
+hash = "d7710e84137f64a70301d65c2a8c0115c5d1bda42af390396a106f8c5604bbab"
+preserve = true
+
+[[files]]
 file = "mods/accessories.pw.toml"
 hash = "ba7432aebc67e37b6adc4ccd296599dc0fd383f55d2026e79d3f7bb28fc2a89f"
 metafile = true
@@ -682,6 +687,15 @@ metafile = true
 [[files]]
 file = "mods/zoomify.pw.toml"
 hash = "96f866de9f3ebaa42dfcb92392684c241ff189f82ce24c3e7a32c1d0b8f37db8"
+metafile = true
+
+[[files]]
+file = "shaderpacks/Solas_Shader_V3.7b_Harvest.zip.txt"
+hash = "2b1b09e7dd37a3c154e17fbc6d388c4fd9b944637e3f205b0b81eaaba8b745ef"
+
+[[files]]
+file = "shaderpacks/solas-shader-v3-7b-harvest.pw.toml"
+hash = "0e4426f3413212ed31fb0e14844c21ce137c93b95a931747009c7f81d9ed145d"
 metafile = true
 
 [[files]]
