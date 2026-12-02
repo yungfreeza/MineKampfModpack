@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "dc2e1e11e4c32c472496428878a00e3b7b92935b8e8e4d4715e76967e340de7d"
+hash = "4827a1d57b5105f235b51d59de718cb06aff83e7abe625004c93ef7c1580d0af"
 metafile = true
 
 [[files]]
@@ -186,17 +186,17 @@ metafile = true
 
 [[files]]
 file = "mods/easy-npc-config-ui.pw.toml"
-hash = "0f642cb3839a8ed442b1db4d7018fb8c460a476785d2ab3be8e1c8ad0ce10c20"
+hash = "bb7465b69dceb4ee83bf3b4e25a87c61638a8c6bcfd9be52a2a5e6189a221964"
 metafile = true
 
 [[files]]
 file = "mods/easy-npc-core.pw.toml"
-hash = "6938a985eb757fc79cb42db90c7f9a2eb07438817cabc595c7d4e9257cad09be"
+hash = "1f41eeb8ee2b0fcdc3de7813911aa6bbd077041174f72c62203b0bd83b708409"
 metafile = true
 
 [[files]]
 file = "mods/easy-npc.pw.toml"
-hash = "b270b5e3213f40b939b6c07152964d4c2f10da647166b83e2b3cbab03807978b"
+hash = "2c7923681b2f21f46180f189a27b308480c2fa8a99e19c7ee1d94096df7bbe43"
 metafile = true
 
 [[files]]
@@ -401,7 +401,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "0e6b4823ea8d6272184507ae8bd9b51e6a1d9cd407fef4ca2e577181fa93eff1"
+hash = "6f801669e1ff8946517caaac838622726ec1c4c81e4875b7160c626083263d8b"
 metafile = true
 
 [[files]]
@@ -601,7 +601,7 @@ metafile = true
 
 [[files]]
 file = "mods/trinitycore.pw.toml"
-hash = "f31c101b31f2d9746772c741d6fbe6d013fc53178eb25467c2ac1931dd2932b5"
+hash = "7dcd1e5129940350f0914e6a17d6c5d3d35f42b484b14918f765c1504455a408"
 metafile = true
 
 [[files]]
@@ -700,4 +700,4 @@ metafile = true
 
 [[files]]
 file = "trinitycore-1.2.5.jar"
-hash = "9fdcfa5874b933d9551e922773f934913978d0f740c197d4a3cbba5d20fd4a97"
+hash = "8f476e2cc09e76d7e0ff31df4134930d1eb4ee457f9f3e0d17ae6597062cfba6"

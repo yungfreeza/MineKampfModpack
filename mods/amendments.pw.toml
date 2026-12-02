@@ -1,13 +1,13 @@
 name = "Amendments"
-filename = "amendments-1.21-2.3.2-fabric.jar"
+filename = "amendments-1.21-2.3.3-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6iTJugQR/versions/M3JxqUwv/amendments-1.21-2.3.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/6iTJugQR/versions/SGtMiBnn/amendments-1.21-2.3.3-fabric.jar"
 hash-format = "sha512"
-hash = "3def4971cfefe1fecb62edf55d60e5878071f446792a04c51f40e93378eb1a950f9a5a614b009d7f1b535b3a05102343f4f08277a4b0d59fa68571805edeb1d8"
+hash = "0a635d80ac18fd0b2407bd55a7467c3db99b9db8004ce3a52c9657287ccc72de385bb963bb331b05ad45fceed7cb9f42e6deb1bd84e19dc15689e34497ef83ce"
 
 [update]
 [update.modrinth]
 mod-id = "6iTJugQR"
-version = "M3JxqUwv"
+version = "SGtMiBnn"

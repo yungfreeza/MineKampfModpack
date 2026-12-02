@@ -8,6 +8,7 @@ hash-format = "sha512"
 hash = "b984af9f268f8ed3b180cab8ddcb927996ab0f6e9072e9d6cbb9a1b4770bcfec38e5569e4a6b1ceff321b831b8c2bf4a03c7eba3034f5b93ba0e1e6a0a12c230"
 
 [update]
+
 [update.modrinth]
 mod-id = "Epm6R3P2"
 version = "ngc1YFkm"
