@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://yungfreeza.github.io/MineKampfModpack/trinitycore-1.2.5.jar"
 hash-format = "sha512"
-hash = "202248d7dacf4cc317d897841806ba20bf7c5a97775213bc4dd8e2dd1a6b3d77bf26039eb56bf6a3adee1da41d4818e7e01a34b9563bf435b6d15b19b639f967"
+hash = "baf52bf5f0050d5951e7aebd45083e3f81d5c5ca7130e481b1ec8a11a93654475e0ea383a26fffa9cea11674ac267b3e91418b58bfd614e6edcd4ac3201611bf"
