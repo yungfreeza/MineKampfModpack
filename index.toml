@@ -10,11 +10,6 @@ hash = "d7710e84137f64a70301d65c2a8c0115c5d1bda42af390396a106f8c5604bbab"
 preserve = true
 
 [[files]]
-file = "mods/accessories.pw.toml"
-hash = "ba7432aebc67e37b6adc4ccd296599dc0fd383f55d2026e79d3f7bb28fc2a89f"
-metafile = true
-
-[[files]]
 file = "mods/alexs-mobs-continued.pw.toml"
 hash = "40a7621ce5dc1d3b86286998c532c182155f9a67612d96c0f90dcd650953867a"
 metafile = true
@@ -31,7 +26,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "4827a1d57b5105f235b51d59de718cb06aff83e7abe625004c93ef7c1580d0af"
+hash = "e74f90497a8c4e8ed075dcb464319d80599ab6d9f75edd788860e6979bbfc7e5"
 metafile = true
 
 [[files]]
@@ -71,7 +66,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "f8bf884ab53c3fd72d4b849f6636288c20486e53f109a5c0f4fd83266959a345"
+hash = "0f677ec485d818db5576b08c61225eccc79e1fcc4704281fed5ea80b98bb364b"
 metafile = true
 
 [[files]]
@@ -86,12 +81,12 @@ metafile = true
 
 [[files]]
 file = "mods/betterend-neoforge.pw.toml"
-hash = "27b33fb09b67195204779a4344b210a0b3b35b231f749576743364ada034f400"
+hash = "3b4a2b2de7e34eeab7d00a57b61e9935cb0c08603592d624ff9d7390fe41c18d"
 metafile = true
 
 [[files]]
 file = "mods/betternether-neoforge.pw.toml"
-hash = "8f3920a0a226e21ea788312a04a975ecdfdad41d506fccf5dd13faeb158ba8e1"
+hash = "3985d3b15ec2c6c5cf04fc390448bb158a80fe136dea30a9802172bcd7a5a2cf"
 metafile = true
 
 [[files]]
@@ -216,17 +211,17 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "1216f53775038b7039930c70f04986ca6091d13d7ed8a76d37c0d4410dfb2d3d"
+hash = "5c3bc73d32608238a7e4d14cdf2ab1f13715098761d3ee07f24644e447c92248"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "1ed7a6439d9c3cd9bc8e7db6a4362eb710de0f4da90b619f883e99f5765e96c0"
+hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -540,11 +535,6 @@ hash = "83b5a1c0b39aa94492a13f319c097ff8e7e55a6718e287e5d73b32f7500f1727"
 metafile = true
 
 [[files]]
-file = "mods/simple-hats-collection.pw.toml"
-hash = "d24efe6a4b6fddbdb67908b10f4e3490a3d615495a1f3ed90489a6f05433facf"
-metafile = true
-
-[[files]]
 file = "mods/simple-hats.pw.toml"
 hash = "ac095f6fbc04eaeebd331f79fa52320d7670c91d5001f923d420d529c5a9d6db"
 metafile = true
@@ -601,7 +591,7 @@ metafile = true
 
 [[files]]
 file = "mods/trinitycore.pw.toml"
-hash = "168c54d50ccbfedee2ac27e97ec419d33cccd2a1c2098b9ad3014b5825cf9955"
+hash = "772df81ef20dc37aa7c744ddc2af11a6b58e75773dc329850143ca966bbe33c7"
 metafile = true
 
 [[files]]
@@ -641,12 +631,12 @@ metafile = true
 
 [[files]]
 file = "mods/walksylib.pw.toml"
-hash = "05b5e5b6256bc522bb30a569ae34b07596b764bcabf7762308189c575db3f283"
+hash = "f77d5de79e6313c90c60bcc507166d04f9dd0e63dab69b5554dedd095c6e45f5"
 metafile = true
 
 [[files]]
 file = "mods/waystones.pw.toml"
-hash = "90af0ef891cfeb34d82498cfa71943a63e883fc6f961896ebb10ca78fd366073"
+hash = "31691be8deff675f966ff968a0eae5cfa933297f712aba1d475bd415be25bca0"
 metafile = true
 
 [[files]]
@@ -700,4 +690,4 @@ metafile = true
 
 [[files]]
 file = "trinitycore-1.2.5.jar"
-hash = "2e4c1340543f80612d494b7a0c30ce6e483c16aeda99f38fccc76b26c37a9e05"
+hash = "6822f6e573a32e52ace7b596077fde80e63c0548b544eb04043c81dbeef8a4d7"
