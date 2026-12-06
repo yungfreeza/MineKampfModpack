@@ -581,7 +581,7 @@ metafile = true
 
 [[files]]
 file = "mods/trinitycore.pw.toml"
-hash = "e3e71abaa358df0605ef7a78392f548090ce74fbbba5d44aeaa3abdd7a9c97a0"
+hash = "8e12f4ff6c3a9c177816e4a81f15214712d2a1537374358c6384931f5ed48e63"
 metafile = true
 
 [[files]]
@@ -670,4 +670,4 @@ metafile = true
 
 [[files]]
 file = "trinitycore-1.2.6.jar"
-hash = "25e1e1cb6a1b787d6a3fc90cd735dbbb3c4ba738cea2487c1be136d3692841f9"
+hash = "f29f5d7f4f66396160908f7a301e00aa46359c2c93183d1c8efa18e0dd57c565"
