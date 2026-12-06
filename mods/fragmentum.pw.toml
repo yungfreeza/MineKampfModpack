@@ -1,13 +1,13 @@
 name = "Fragmentum"
-filename = "fragmentum-5.5.0+1.21.1-fabric.jar"
+filename = "fragmentum-5.6.0+1.21.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/49C5QgTK/versions/qFv7yaqx/fragmentum-5.5.0%2B1.21.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/49C5QgTK/versions/Ua27Rp88/fragmentum-5.6.0%2B1.21.1-fabric.jar"
 hash-format = "sha512"
-hash = "0dced184473a863ffce917e9c5816137dcac9feb218457b13843b95dc69b0a2c92ef9bfc08002276f122488e400b017243443d03145df29fa1f288ef0f014387"
+hash = "b19f3e9da2149232176c5c3d9c6816c326ebb3683f45c91447b9fec3ca7cbacf8fd3a477c273451eb9ad4f6bed0612e31c0a39a09165f16826beb5e4f16d8f0d"
 
 [update]
 [update.modrinth]
 mod-id = "49C5QgTK"
-version = "qFv7yaqx"
+version = "Ua27Rp88"

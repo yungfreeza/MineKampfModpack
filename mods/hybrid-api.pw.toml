@@ -1,13 +1,13 @@
 name = "Hybrid API [HAPI]"
-filename = "hapi-fabric-1.21.1-1.2.0.jar"
+filename = "hapi-fabric-1.21.1-1.2.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/yv9f5EAG/versions/NzvyxSy9/hapi-fabric-1.21.1-1.2.0.jar"
+url = "https://cdn.modrinth.com/data/yv9f5EAG/versions/42qd4672/hapi-fabric-1.21.1-1.2.1.jar"
 hash-format = "sha512"
-hash = "bbd9450d555ad073ba7ade3c565b94875f3d0a801b75bb488b5cb4f751eb2c47dd9b9a11b7c3bd8dcd9e2aa1ad1dd5b10e5d40cadfcaae7f39beb7cf389180b4"
+hash = "95256fa4f7fcc0606df76359041ab040ae4e41061f0f97dd452fa30574748c1135667aa710b5293ffdd024125da00a8eb3ed731ff309ef593b9f3ecef178e375"
 
 [update]
 [update.modrinth]
 mod-id = "yv9f5EAG"
-version = "NzvyxSy9"
+version = "42qd4672"

@@ -35,11 +35,6 @@ hash = "bc5bb9c17c071be6f2abb8f678a1f4f82252971070c8f9b2249169558999dc64"
 metafile = true
 
 [[files]]
-file = "mods/appleskin.pw.toml"
-hash = "17fc9c6cab5ae0ea6973440f143ad6ffa4e5d373749c80077b631dbbe4df3f3b"
-metafile = true
-
-[[files]]
 file = "mods/aquamirae.pw.toml"
 hash = "6b2f00605f505b8369f6ced252d2c6a57197a552739b229005e6911ec57f2ce0"
 metafile = true
@@ -181,17 +176,17 @@ metafile = true
 
 [[files]]
 file = "mods/easy-npc-config-ui.pw.toml"
-hash = "bb7465b69dceb4ee83bf3b4e25a87c61638a8c6bcfd9be52a2a5e6189a221964"
+hash = "809ac61f97687fde3433648b852ea5d0228b2022b9eb91e2e56432663dc71a02"
 metafile = true
 
 [[files]]
 file = "mods/easy-npc-core.pw.toml"
-hash = "1f41eeb8ee2b0fcdc3de7813911aa6bbd077041174f72c62203b0bd83b708409"
+hash = "c49b151a3c4939afc9c615ef1b453a66da5767a45b91292232b4aa100c164913"
 metafile = true
 
 [[files]]
 file = "mods/easy-npc.pw.toml"
-hash = "2c7923681b2f21f46180f189a27b308480c2fa8a99e19c7ee1d94096df7bbe43"
+hash = "5b74d8b697aaacc2e3d33af1001d382c7a95751cc1ef3ef5e059f630898edd16"
 metafile = true
 
 [[files]]
@@ -211,7 +206,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "5c3bc73d32608238a7e4d14cdf2ab1f13715098761d3ee07f24644e447c92248"
+hash = "38b4cebc92c25169fa6f3da1ea2de633f30bd98508e87ac55431547f4900394b"
 metafile = true
 
 [[files]]
@@ -256,7 +251,7 @@ metafile = true
 
 [[files]]
 file = "mods/fragmentum.pw.toml"
-hash = "d014d0cb9b2d8d06a090659b44db6eebe2804d31d3f4f6dd248fb56b9a3b4821"
+hash = "7c5eb174940ecfba5d6641dc772eb28cb3656cbeb69eb2c135f3bbfb1553a98b"
 metafile = true
 
 [[files]]
@@ -286,12 +281,12 @@ metafile = true
 
 [[files]]
 file = "mods/hybrid-api.pw.toml"
-hash = "bcae8d1a84427de0d45de0c15774b24428b3e504f39e4798db84678e13d1d754"
+hash = "950cbe823a3373d05c8f48bb8cebfc9d09a6d14cdf024abd830904127f0563f4"
 metafile = true
 
 [[files]]
 file = "mods/hybrid-aquatic.pw.toml"
-hash = "c38cb7a3e65c7881ba50d0173de443ae0f4f72ba734d0eda0b1ac5d34f74a678"
+hash = "4c79cddf208adaaa23f659df1a127ad94f50fab460a42e8bafdd1b86be0d74b0"
 metafile = true
 
 [[files]]
@@ -326,7 +321,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "055d4e19bfa2296fdbc9742c7818246170d1098527a992cbdac4cde164312a7b"
+hash = "6dbce19672448310d6d6a15f68bd77d6dab1fc656732e0a7d8eb63309d073210"
 metafile = true
 
 [[files]]
@@ -530,11 +525,6 @@ hash = "972f63ff16f3abd3f548d7287333b9dc1f0afdddeb4e4c620731bd843ad4a3d1"
 metafile = true
 
 [[files]]
-file = "mods/shulkerboxtooltip.pw.toml"
-hash = "83b5a1c0b39aa94492a13f319c097ff8e7e55a6718e287e5d73b32f7500f1727"
-metafile = true
-
-[[files]]
 file = "mods/simple-hats.pw.toml"
 hash = "ac095f6fbc04eaeebd331f79fa52320d7670c91d5001f923d420d529c5a9d6db"
 metafile = true
@@ -591,7 +581,7 @@ metafile = true
 
 [[files]]
 file = "mods/trinitycore.pw.toml"
-hash = "c43cce75d243760a11901e99ea8dcfa51f3ad62d9cee008d65e6349388ccf5c2"
+hash = "e3e71abaa358df0605ef7a78392f548090ce74fbbba5d44aeaa3abdd7a9c97a0"
 metafile = true
 
 [[files]]
@@ -612,11 +602,6 @@ metafile = true
 [[files]]
 file = "mods/view-distance-fix.pw.toml"
 hash = "3deb2f1128a593eb00319d4f341a40bdd54fda6e32531992067107ae24185665"
-metafile = true
-
-[[files]]
-file = "mods/visual-workbench.pw.toml"
-hash = "99e9e4bbcf17d7be670fb737e4da6709eaa7d3bb83f795011444a0d961348331"
 metafile = true
 
 [[files]]
@@ -675,11 +660,6 @@ hash = "735995fbc0515fd4bf94fa9a6060ada43620827cfaa9c6dae5d74d7bacc6259e"
 metafile = true
 
 [[files]]
-file = "mods/zoomify.pw.toml"
-hash = "96f866de9f3ebaa42dfcb92392684c241ff189f82ce24c3e7a32c1d0b8f37db8"
-metafile = true
-
-[[files]]
 file = "shaderpacks/Solas_Shader_V3.7b_Harvest.zip.txt"
 hash = "2b1b09e7dd37a3c154e17fbc6d388c4fd9b944637e3f205b0b81eaaba8b745ef"
 
@@ -689,5 +669,5 @@ hash = "64a6685f05c2174f8831bde8f1543a307128973bfb827087995d0e691e9b9060"
 metafile = true
 
 [[files]]
-file = "trinitycore-1.2.5.jar"
-hash = "537bbe734e267637be325c2b8d9032dd11744b2788c02acf8df07a765a7c17a6"
+file = "trinitycore-1.2.6.jar"
+hash = "25e1e1cb6a1b787d6a3fc90cd735dbbb3c4ba738cea2487c1be136d3692841f9"

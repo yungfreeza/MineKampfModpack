@@ -1,14 +1,14 @@
 name = "Easy NPC: Core"
-filename = "easy_npc-fabric-1.21.1-7.21.0.jar"
+filename = "easy_npc-fabric-1.21.1-7.22.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Epm6R3P2/versions/ngc1YFkm/easy_npc-fabric-1.21.1-7.21.0.jar"
+url = "https://cdn.modrinth.com/data/Epm6R3P2/versions/sjXFjTMw/easy_npc-fabric-1.21.1-7.22.2.jar"
 hash-format = "sha512"
-hash = "b984af9f268f8ed3b180cab8ddcb927996ab0f6e9072e9d6cbb9a1b4770bcfec38e5569e4a6b1ceff321b831b8c2bf4a03c7eba3034f5b93ba0e1e6a0a12c230"
+hash = "827482abbac7eb519e02ea624958901e6ec0a3dc24a843c40542c4c8b4ddb4638594f6309303dc8768db0c15d5d9414cdd43fcef79f35445ecffbd75eef82ee1"
 
 [update]
 
 [update.modrinth]
 mod-id = "Epm6R3P2"
-version = "ngc1YFkm"
+version = "sjXFjTMw"
