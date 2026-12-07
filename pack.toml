@@ -1,12 +1,12 @@
 name = "MineKampf"
 author = "freeza"
-version = "1.1.0"
+version = "1.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "35f632e8380911772e28ac4fd65785e48f989fa70dc54742e22724c75bfb401f"
+hash = "708babb1f0fbdabe6fe8a8b577d99a412193ddbee53da9e995b45d7eb3414754"
 
 [versions]
 minecraft = "1.21.1"

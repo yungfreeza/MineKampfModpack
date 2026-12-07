@@ -1,8 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "Solas Shader V3.7b.zip.txt"
-hash = "2b1b09e7dd37a3c154e17fbc6d388c4fd9b944637e3f205b0b81eaaba8b745ef"
+file = "config/everycomp-entries.json"
+hash = "bcd1690c640eb3bcc29271d0250e5c3145eb9cbaadb5da5673a4f70636cbf0c9"
 
 [[files]]
 file = "config/iris.properties"
@@ -66,7 +66,7 @@ metafile = true
 
 [[files]]
 file = "mods/bclib-neoforge.pw.toml"
-hash = "b775e6cdcaf8af86a81da25b4b22a0bc860cf8fa60b047765b495c9024d29159"
+hash = "653dc0751cac905bca63e198fc1951f67d3579dd0029b756223228365dc3f08c"
 metafile = true
 
 [[files]]
@@ -76,12 +76,12 @@ metafile = true
 
 [[files]]
 file = "mods/betterend-neoforge.pw.toml"
-hash = "3b4a2b2de7e34eeab7d00a57b61e9935cb0c08603592d624ff9d7390fe41c18d"
+hash = "de2b5cba84a3c4d6b6628bd97cce8ada9aa3b10f15babe5957d23fa62e946d81"
 metafile = true
 
 [[files]]
 file = "mods/betternether-neoforge.pw.toml"
-hash = "3985d3b15ec2c6c5cf04fc390448bb158a80fe136dea30a9802172bcd7a5a2cf"
+hash = "e5ddb77e56065caae4984b1eb356f0db29f6177cb4409d8ff680d7abe9c36833"
 metafile = true
 
 [[files]]
@@ -391,7 +391,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "6f801669e1ff8946517caaac838622726ec1c4c81e4875b7160c626083263d8b"
+hash = "234e8d9672ace474e6232d2467430f5b9868c1ad2a16abbe24931621d434e537"
 metafile = true
 
 [[files]]
@@ -581,7 +581,7 @@ metafile = true
 
 [[files]]
 file = "mods/trinitycore.pw.toml"
-hash = "8e12f4ff6c3a9c177816e4a81f15214712d2a1537374358c6384931f5ed48e63"
+hash = "980dd47d67d9a0cec9b47e3a50a5f1bb2b8b505fd86bb632c588390f9a0ea4b6"
 metafile = true
 
 [[files]]
@@ -667,7 +667,3 @@ hash = "2b1b09e7dd37a3c154e17fbc6d388c4fd9b944637e3f205b0b81eaaba8b745ef"
 file = "shaderpacks/solas-shader-v3-7b-harvest.pw.toml"
 hash = "64a6685f05c2174f8831bde8f1543a307128973bfb827087995d0e691e9b9060"
 metafile = true
-
-[[files]]
-file = "trinitycore-1.2.6.jar"
-hash = "f29f5d7f4f66396160908f7a301e00aa46359c2c93183d1c8efa18e0dd57c565"
