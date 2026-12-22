@@ -670,7 +670,7 @@ metafile = true
 
 [[files]]
 file = "mods/trinitycore.pw.toml"
-hash = "ee9162ac90300ac608aa756c534e4423b784e35da6235556126de0b9b6fab2d0"
+hash = "d0b90fe1631c96714e150ec81bd6ef4b5940e098634002cb7cf521a9b6c8dcad"
 metafile = true
 
 [[files]]
