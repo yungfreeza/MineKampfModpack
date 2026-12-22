@@ -90,7 +90,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "e74f90497a8c4e8ed075dcb464319d80599ab6d9f75edd788860e6979bbfc7e5"
+hash = "e289b289750a68b8d68519937154b0c28e4ac94fbe1d8e25b92cbf87fe24c9a5"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/bclib-neoforge.pw.toml"
-hash = "653dc0751cac905bca63e198fc1951f67d3579dd0029b756223228365dc3f08c"
+hash = "7e42dab063c913cf9814912281bafc4e8dfb7520beae22535ce104f5252ba4a9"
 metafile = true
 
 [[files]]
@@ -150,12 +150,12 @@ metafile = true
 
 [[files]]
 file = "mods/betterend-neoforge.pw.toml"
-hash = "de2b5cba84a3c4d6b6628bd97cce8ada9aa3b10f15babe5957d23fa62e946d81"
+hash = "0a86e23e2ae1356b3d758392ee349da5e00a9683c5d60cf91855f0c41464ebc5"
 metafile = true
 
 [[files]]
 file = "mods/betternether-neoforge.pw.toml"
-hash = "e5ddb77e56065caae4984b1eb356f0db29f6177cb4409d8ff680d7abe9c36833"
+hash = "71a4057b1ca2955ce3f8332bc8b6636ef71ad45e35bf07fd280f73c8a60e0209"
 metafile = true
 
 [[files]]
@@ -190,7 +190,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "446c173c87b7908daee86b0dee89c6b628c77beb7a0bc091ff5252b7c0062080"
+hash = "74ca1823c7a23e2759f1c96d9b3ae711ade5d1f8b759066899a2789cce9ba876"
 metafile = true
 
 [[files]]
@@ -200,7 +200,7 @@ metafile = true
 
 [[files]]
 file = "mods/consumableoptimizer.pw.toml"
-hash = "bef645de937293edf7106531bef94e6f93756046d28c1b91a38925e0c0daefb6"
+hash = "53a17f9ac30583f49d21dacf8e1c0a906bdb7f4581eafec2a6c088c7a08f3d59"
 metafile = true
 
 [[files]]
@@ -250,17 +250,17 @@ metafile = true
 
 [[files]]
 file = "mods/easy-npc-config-ui.pw.toml"
-hash = "809ac61f97687fde3433648b852ea5d0228b2022b9eb91e2e56432663dc71a02"
+hash = "8602cb8f02710db5d022339276a8be3413ce2844755cd4179a4c236d01946c2f"
 metafile = true
 
 [[files]]
 file = "mods/easy-npc-core.pw.toml"
-hash = "c49b151a3c4939afc9c615ef1b453a66da5767a45b91292232b4aa100c164913"
+hash = "e94ada313da1b21e99bc1013667b71012d568ff387bb7720ece431ab608dbe97"
 metafile = true
 
 [[files]]
 file = "mods/easy-npc.pw.toml"
-hash = "5b74d8b697aaacc2e3d33af1001d382c7a95751cc1ef3ef5e059f630898edd16"
+hash = "aa61622edbc417006472d0d1bec65a077423edb1e9041fdcad3ca7cd6bd6ec63"
 metafile = true
 
 [[files]]
@@ -280,7 +280,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "38b4cebc92c25169fa6f3da1ea2de633f30bd98508e87ac55431547f4900394b"
+hash = "cee8803e4eedeea47d1449daa5848d1a7ea27a1b372eccc9598b5da117cb689d"
 metafile = true
 
 [[files]]
@@ -405,7 +405,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "ebf0dae777cc19c354a662dc8144009dff7269b2d05624b4591fcb7de56fc14e"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
 
 [[files]]
@@ -475,7 +475,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "234e8d9672ace474e6232d2467430f5b9868c1ad2a16abbe24931621d434e537"
+hash = "fa1d4ef390cc3fd2b908fdff6ffa6e7c7fc8cf73117d74e00235d5c7be13cc59"
 metafile = true
 
 [[files]]
@@ -495,7 +495,7 @@ metafile = true
 
 [[files]]
 file = "mods/nether-descent.pw.toml"
-hash = "b7f6d87ae2febab13093824f3f126fb90db2d79c722c70f094704ef90234603c"
+hash = "7055fce83c4ee2be5f7e3a1a3480fa1055ffe635104f8d8ba3e1d6fedb38711e"
 metafile = true
 
 [[files]]
@@ -560,7 +560,7 @@ metafile = true
 
 [[files]]
 file = "mods/reconnectible-chains.pw.toml"
-hash = "5b4fd9d58570b576884cab3f7d65faadd0456cd51e675fd345f5c7719034a00b"
+hash = "0c0ca4aee9632682e9069fef0521f6f15be5a9d2e5d0e6593f325c95a86576f3"
 metafile = true
 
 [[files]]
@@ -640,7 +640,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "ad4303b7842c408bb61ac88a674186aa52a80073810d209f81ff5e56d84f249e"
+hash = "7f061e5324489c6aacca12bbcee37ac1f74b485254695098a553d537b6772c09"
 metafile = true
 
 [[files]]
@@ -695,7 +695,7 @@ metafile = true
 
 [[files]]
 file = "mods/walksylib.pw.toml"
-hash = "f77d5de79e6313c90c60bcc507166d04f9dd0e63dab69b5554dedd095c6e45f5"
+hash = "096e03e839a9ac531f680d89d26b59ffac4fd0bb41e251b31fa621c38e79b875"
 metafile = true
 
 [[files]]
@@ -710,12 +710,12 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver-neoforge.pw.toml"
-hash = "92b4836f6a3cef50f83e33708882acc8eb7a664468a8fc2e23dff9e8b6a7dd2d"
+hash = "6a6c79e8166cbf3d9d749782c1e29f493ced5fe4e64280c847c1acf38bab5dfa"
 metafile = true
 
 [[files]]
 file = "mods/wunderlib-neoforge.pw.toml"
-hash = "8987f1f1599c8fee85f5160575668742d306cb8193303b6ef7643f7a0b718eb9"
+hash = "052361e072451db8faa753e2a198a839a9cd3ec27d2f245414695027fb6975a3"
 metafile = true
 
 [[files]]
