@@ -1,8 +1,8 @@
 name = "TrinityCore"
-filename = "trinitycore-1.2.6.jar"
+filename = "trinitycore-1.2.7.jar"
 side = "both"
 
 [download]
-url = "https://yungfreeza.github.io/MineKampfModpack/trinitycore-1.2.6.jar"
+url = "https://yungfreeza.github.io/MineKampfModpack/trinitycore-1.2.7.jar"
 hash-format = "sha512"
-hash = "fb1010f2bf3e8118d5889319b3b67c5feecb7a149647553f1a3c32531741c6ac32079cc1e5632e0358bf0d4957716d01cc6ed03548b7d99dc10afa47db3ef372"
+hash = "63d88b454e0ac6a149ee0c92c55bc28222ca19c205bcf1d76bf3ef53dece462ae8a521906e2d394146e0527df8e966994fcafec7ce7a50c7c5521ec2e9117dff"
