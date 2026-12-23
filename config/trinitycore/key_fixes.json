@@ -1,0 +1,12 @@
+{
+  "iris.keybind.reload": "key.keyboard.unknown",
+  "iris.keybind.shaderPackSelection": "key.keyboard.unknown",
+  "key.holdmyitems.inspect": "key.keyboard.unknown",
+  "key.holdmyitems.debug_tables": "key.keyboard.unknown",
+  "key.hmi_animation_editor.open": "key.keyboard.unknown",
+  "gui.xaero_enlarge_map": "key.keyboard.unknown",
+  "gui.xaero_minimap_settings": "key.keyboard.unknown",
+  "gui.xaero_new_waypoint": "key.keyboard.n",
+  "supplementaries.keybind.quiver": "key.keyboard.h",
+  "key.travelersbackpack.cycle_tool": "key.keyboard.x"
+}

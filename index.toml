@@ -66,12 +66,21 @@ file = "config/supplementaries-client.json"
 hash = "8c0ab3e68c2e51a929fb565fe334f0a2f65e0a3943f387a80119d2f4bf58b5fc"
 
 [[files]]
+file = "config/trinitycore/key_fixes.json"
+hash = "3c0f44c6521e51a5f53bc2d841eb3361a9de63028d109bd3d93fee3b21efc271"
+
+[[files]]
 file = "config/wakes.json"
 hash = "bde38218c958ac345cada197dfa090d5c0cee9021cfe3c9e0e1e82b094c52512"
 
 [[files]]
 file = "config/windy-config.json"
 hash = "b0a9620eb61c344a858051eee8e0a89830dda32d52444a924da009c2b2ca5faa"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "86e8db975d11169d987281d9f0462a48a938c0c5a00b4ca66bb7dbfc47bdc7e8"
+preserve = true
 
 [[files]]
 file = "mods/alexs-mobs-continued.pw.toml"
@@ -670,7 +679,7 @@ metafile = true
 
 [[files]]
 file = "mods/trinitycore.pw.toml"
-hash = "d0b90fe1631c96714e150ec81bd6ef4b5940e098634002cb7cf521a9b6c8dcad"
+hash = "0f280f9d65ecbdc0dcd40b2f4067c613c6c3688a260a00d00c405f3c2b0dbebe"
 metafile = true
 
 [[files]]
@@ -716,6 +725,11 @@ metafile = true
 [[files]]
 file = "mods/wunderlib-neoforge.pw.toml"
 hash = "052361e072451db8faa753e2a198a839a9cd3ec27d2f245414695027fb6975a3"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "3d9b82d9ae5481fb89d2b9ee9078ab07abe7f173c721b5fe305ee61e143d4a51"
 metafile = true
 
 [[files]]
